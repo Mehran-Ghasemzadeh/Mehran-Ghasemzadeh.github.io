@@ -26,6 +26,9 @@
     "name": "Mehran Ghasemzadeh",
     "honorificPrefix": "Professor",
     "url": "https://mehran-ghasemzadeh.github.io/",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=h27ng2UAAAAJ&hl=en"
+    ],
     "image": "https://mehran-ghasemzadeh.github.io/portrait.jpg",
     "description": "Professor and researcher in thrombosis and hemostasis, platelet biology and signaling, transfusion medicine, innate immunity, and cardiovascular disease.",
     "alumniOf": {
@@ -262,6 +265,73 @@
       font-size: 13px;
     }
 
+
+    .publication-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin: 18px 0 24px;
+    }
+
+    .publication-search {
+      flex: 1;
+      min-width: 220px;
+      padding: 11px 13px;
+      border: 1px solid #cbd8df;
+      border-radius: 5px;
+      font: inherit;
+    }
+
+    .publication {
+      padding: 18px 0;
+      border-bottom: 1px solid #e4ebef;
+    }
+
+    .publication:last-child {
+      border-bottom: 0;
+    }
+
+    .publication h3 {
+      margin: 0 0 7px;
+      color: #1d526c;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .publication .authors {
+      margin: 0 0 5px;
+      color: #405466;
+      font-size: 14px;
+    }
+
+    .publication .journal {
+      margin: 0;
+      color: #647587;
+      font-size: 13px;
+      font-style: italic;
+    }
+
+    .publication-group-title {
+      margin: 28px 0 5px;
+      color: #102b46;
+      font-size: 20px;
+    }
+
+    .publication-count {
+      color: #647587;
+      font-size: 13px;
+    }
+
+    .profile-links a.primary-profile {
+      background: #dcebed;
+      border: 1px solid #9fc6cb;
+    }
+
+    .publication[hidden] {
+      display: none;
+    }
+
     @media (max-width: 650px) {
       header {
         padding: 18px 6%;
@@ -408,39 +478,280 @@
   </section>
 
   <section id="publications">
-    <h2>Selected Publications</h2>
-
+    <h2>Publications</h2>
     <p>
-      Scientific publications and research contributions in
-      platelet biology, thrombosis and hemostasis, transfusion
-      medicine, and immunology.
+      A bibliography of research publications and scholarly contributions.
+      The records below are reproduced from the author's Google Scholar export.
+    </p>
+    <p class="note">
+      Publication details are shown as provided in the exported record. DOI links
+      are not included where a DOI was not supplied in the source file.
     </p>
 
-    <p class="note">
-      A selected list of publications, including journal details
-      and DOI links, will be added here.
-    </p>
+    <h3 class="publication-group-title">Selected Publications</h3>
+    <div id="featured-publications">
+      <article class="publication">
+        <h3>Design of a modified platelet immunofluorescence test to assess platelet‐reactive antibody burden and its association with platelet functional exhaustion and clinical features in chronic immune thrombocytopenia</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Heidari, Nazanin; Faranoush, Mohammad; Pezeshki, Seyed Mohammad Sadegh; Gardiner, Elizabeth E; Ghasemzadeh, Mehran</p>
+        <p class="journal">British Journal of Haematology · 2026 · Vol. 209 · No. 3 · pp. 1258-1268</p>
+      </article>
+      <article class="publication">
+        <h3>Enhanced GPVI-dependent platelet pro-adhesive activity in patients with advanced coronary artery disease</h3>
+        <p class="authors">Heydari, Farshad; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Thrombosis and Thrombolysis · 2026 · Vol. 59 · No. 3 · pp. 616-629</p>
+      </article>
+      <article class="publication">
+        <h3>Impaired Platelet Adhesion to Collagen in Chronic Immune Thrombocytopenia: Association with Clinical Phenotype and Implications for Platelet Functional Exhaustion</h3>
+        <p class="authors">Pezeshki, Seyed Mohammad Sadegh; Hosseini, Ehteramolsadat; Faranoush, Mohammad; Heidari, Nazanin; Gardiner, Elizabeth E; Ghasemzadeh, Mehran</p>
+        <p class="journal">Seminars in Thrombosis and Hemostasis · 2026</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet–NK cell interplay in advanced coronary artery disease is associated with pre-exhausted NK cell dysfunction without upregulation of the immune checkpoint receptor NKG2A</h3>
+        <p class="authors">Ghasemzadeh, Alireza; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Scientific Reports · 2026 · Vol. 16 · No. 1 · pp. 28885</p>
+      </article>
+      <article class="publication">
+        <h3>Indications of platelet indices in coronary artery disease (CAD): more insights into their diagnostic and prognostic importance</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Pezeshki, Seyed Mohammad Sadegh; Ghasemzadeh, Alireza; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Thrombosis and Thrombolysis · 2025 · Vol. 58 · No. 7 · pp. 806-820</p>
+      </article>
+      <article class="publication">
+        <h3>Interplay between platelet and T lymphocyte after coronary artery bypass grafting (CABG): evidence for platelet mediated post-CABG immunomodulation</h3>
+        <p class="authors">Farhid, Fateme; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Microvascular research · 2025 · Vol. 160 · pp. 104805</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet-leukocyte crosstalk in COVID-19: How might the reciprocal links between thrombotic events and inflammatory state affect treatment strategies and disease prognosis?</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Ahmadi, Javad; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Thrombosis Research · 2022 · Vol. 213 · pp. 179-194</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet spreading on fibrinogen matrix, a reliable and sensitive marker of platelet functional activity during storage: E. Hosseini et al.</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran; Azizvakili, Elaheh; Beshkar, Pezhman</p>
+        <p class="journal">Journal of thrombosis and thrombolysis · 2019 · Vol. 48 · No. 3 · pp. 430-438</p>
+      </article>
+      <article class="publication">
+        <h3>Intraplatelet reactive oxygen species (ROS) correlate with the shedding of adhesive receptors, microvesiculation and platelet adhesion to collagen during storage: does endogenous ROS generation downregulate platelet adhesive function?</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat; Roudsari, Zahra Oushyani; Zadkhak, Parvin</p>
+        <p class="journal">Thrombosis Research · 2018 · Vol. 163 · pp. 153-161</p>
+      </article>
+    </div>
+
+    <h3 class="publication-group-title">Complete Publication List</h3>
+    <p class="publication-count">39 records · Sorted by publication year</p>
+    <div class="publication-tools">
+      <input class="publication-search" id="publicationSearch" type="search"
+             placeholder="Search publications by title, author, or journal"
+             aria-label="Search publications">
+    </div>
+    <div id="all-publications">
+      <article class="publication">
+        <h3>Design of a modified platelet immunofluorescence test to assess platelet‐reactive antibody burden and its association with platelet functional exhaustion and clinical features in chronic immune thrombocytopenia</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Heidari, Nazanin; Faranoush, Mohammad; Pezeshki, Seyed Mohammad Sadegh; Gardiner, Elizabeth E; Ghasemzadeh, Mehran</p>
+        <p class="journal">British Journal of Haematology · 2026 · Vol. 209 · No. 3 · pp. 1258-1268</p>
+      </article>
+      <article class="publication">
+        <h3>Enhanced GPVI-dependent platelet pro-adhesive activity in patients with advanced coronary artery disease</h3>
+        <p class="authors">Heydari, Farshad; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Thrombosis and Thrombolysis · 2026 · Vol. 59 · No. 3 · pp. 616-629</p>
+      </article>
+      <article class="publication">
+        <h3>Impaired Platelet Adhesion to Collagen in Chronic Immune Thrombocytopenia: Association with Clinical Phenotype and Implications for Platelet Functional Exhaustion</h3>
+        <p class="authors">Pezeshki, Seyed Mohammad Sadegh; Hosseini, Ehteramolsadat; Faranoush, Mohammad; Heidari, Nazanin; Gardiner, Elizabeth E; Ghasemzadeh, Mehran</p>
+        <p class="journal">Seminars in Thrombosis and Hemostasis · 2026</p>
+      </article>
+      <article class="publication">
+        <h3>Partitioning of platelet-derived mitochondrial DNA between microparticle (MP)-associated and MP/platelet-depleted fractions during apheresis platelet storage: Predominance of a conserved MP-associated fraction</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Robati, Zeinab Nazari; Samiee, Shahram; Ghasemzadeh, Mehran</p>
+        <p class="journal">Experimental and Molecular Pathology · 2026 · Vol. 148 · pp. 105084</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet–NK cell interplay in advanced coronary artery disease is associated with pre-exhausted NK cell dysfunction without upregulation of the immune checkpoint receptor NKG2A</h3>
+        <p class="authors">Ghasemzadeh, Alireza; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Scientific Reports · 2026 · Vol. 16 · No. 1 · pp. 28885</p>
+      </article>
+      <article class="publication">
+        <h3>A Critical Review on BH 3 Mimetic Drugs and the Treatment of Cancer‐Associated Thrombosis (CAT): A Proposed Design for a Drug Delivery System Capable of Simultaneously Targeting Tumor Cells and Activated Platelets</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Heidari, Nazanin; Naghinezhad, Jalal; Ghasemzadeh, Alireza; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Cancer Medicine · 2025 · Vol. 14 · No. 18 · pp. e71270</p>
+      </article>
+      <article class="publication">
+        <h3>A design for an efficient functional panel that determines platelet exhaustion levels to differentiate responder and non-responder ITP patients</h3>
+        <p class="authors">Heidari, Nazanin; Hosseini, Ehteramolsadat; Faranoush, Mohammad; Pezeshki, Seyed Mohammad Sadegh; Teimourpour, Amir; Gardiner, Elizabeth E; Ghasemzadeh, Mehran</p>
+        <p class="journal">Scientific Reports · 2025 · Vol. 15 · No. 1 · pp. 38271</p>
+      </article>
+      <article class="publication">
+        <h3>Indications of platelet indices in coronary artery disease (CAD): more insights into their diagnostic and prognostic importance</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Pezeshki, Seyed Mohammad Sadegh; Ghasemzadeh, Alireza; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Thrombosis and Thrombolysis · 2025 · Vol. 58 · No. 7 · pp. 806-820</p>
+      </article>
+      <article class="publication">
+        <h3>Interplay between platelet and T lymphocyte after coronary artery bypass grafting (CABG): evidence for platelet mediated post-CABG immunomodulation</h3>
+        <p class="authors">Farhid, Fateme; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Microvascular research · 2025 · Vol. 160 · pp. 104805</p>
+      </article>
+      <article class="publication">
+        <h3>The Reactive Oxygen Species Scavenger N‐Acetyl‐L‐Cysteine Reduces Storage‐Dependent Decline in Integrin αIIbβ3‐Mediated Platelet Function, Inhibiting Pre‐Activation of Integrin and Its β3 Subunit Cleavage</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Beyranvand, Zahra; Schoenwaelder, Simone M; Farhid, Fateme; Ghasemzadeh, Mehran</p>
+        <p class="journal">Oxidative Medicine and Cellular Longevity · 2025 · Vol. 2025 · No. 1 · pp. 7499648</p>
+      </article>
+      <article class="publication">
+        <h3>Coronary artery bypass grafting (CABG) induces pro-inflammatory and immunomodulatory phenotype of platelets in the absence of a pro-aggregatory state</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Ahmadi, Javad; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Microvascular research · 2024 · Vol. 153 · pp. 104669</p>
+      </article>
+      <article class="publication">
+        <h3>Designing a linear accelerator-based “X irradiation system” for platelet products: an efficient, safe, accessible and cost-effective alternative for conventional X-or gamma irradiators</h3>
+        <p class="authors">Naghinezhad, Jalal; Hosseini, Ehteramolsadat; Siavashpour, Zahra; Houshyari, Mohammad; Khajetash, Benyamin; Ghasemzadeh, Mehran</p>
+        <p class="journal">Scientific Reports · 2024 · Vol. 14 · No. 1 · pp. 28363</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet transfusion enhances pro‐aggregatory status shortly after coronary artery bypass grafting (CABG) while modulating platelet pro‐inflammatory state 1‐week post‐surgery</h3>
+        <p class="authors">Ahmadi, Javad; Hosseini, Ehteramolsadat; Kargar, Faranak; Maghsudlu, Mahtab; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Cellular and Molecular Medicine · 2024 · Vol. 28 · No. 15 · pp. e18573</p>
+      </article>
+      <article class="publication">
+        <h3>Reduction of ristocetin-induced platelet aggregation (RIPA) during storage despite plasma renewal: evidence for hemostatic importance of GPIbα shedding</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Taherabadi, Emad; Rajabi, Ali; Ghasemzadeh, Mehran</p>
+        <p class="journal">Expert Review of Hematology · 2024 · Vol. 17 · No. 7 · pp. 391-403</p>
+      </article>
+      <article class="publication">
+        <h3>Gamma irradiation induces a pro-apoptotic state in longer stored platelets, without progressing to an overt apoptosis by day 7 of storage</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Nodeh, Fatemeh Kiani; Ghasemzadeh, Mehran</p>
+        <p class="journal">Apoptosis · 2023 · Vol. 28 · No. 7 · pp. 1141-1153</p>
+      </article>
+      <article class="publication">
+        <h3>Stable CAD patients show higher levels of platelet-borne TGF-β1 associated with a superior pro-inflammatory state than the pro-aggregatory status; evidence highlighting the importance of platelet-derived TGF-β1 in atherosclerosis</h3>
+        <p class="authors">Ahmadi, Javad; Hosseini, Ehteramolsadat; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of thrombosis and thrombolysis · 2023 · Vol. 55 · No. 1 · pp. 102-115</p>
+      </article>
+      <article class="publication">
+        <h3>Agitation-dependent biomechanical forces modulate GPVI receptor expression and platelet adhesion capacity during storage</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Solouki, Amin; Haghshenas, Masood; Ghasemzadeh, Mehran; Schoenwaelder, Simone M</p>
+        <p class="journal">Thrombosis Journal · 2022 · Vol. 20 · No. 1 · pp. 3</p>
+      </article>
+      <article class="publication">
+        <h3>Irradiation of platelets in transfusion medicine: risk and benefit judgments</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Kianinodeh, Fatemeh; Ghasemzadeh, Mehran</p>
+        <p class="journal">Platelets · 2022 · Vol. 33 · No. 5 · pp. 666-678</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet-leukocyte crosstalk in COVID-19: How might the reciprocal links between thrombotic events and inflammatory state affect treatment strategies and disease prognosis?</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Ahmadi, Javad; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Thrombosis Research · 2022 · Vol. 213 · pp. 179-194</p>
+      </article>
+      <article class="publication">
+        <h3>The effect of gamma irradiation on platelet redox state during storage</h3>
+        <p class="authors">Nodeh, Fatemeh Kiani; Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran</p>
+        <p class="journal">Transfusion · 2021 · Vol. 61 · No. 2 · pp. 579-593</p>
+      </article>
+      <article class="publication">
+        <h3>Collagen-dependent platelet dysfunction and its relevance to either mitochondrial ROS or cytosolic superoxide generation: a question about the quality and functional competence of long-stored platelets</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Hojjati, Saba; Afzalniaye gashti, Safoora; Ghasemzadeh, Mehran</p>
+        <p class="journal">Thrombosis journal · 2020 · Vol. 18 · No. 1 · pp. 18</p>
+      </article>
+      <article class="publication">
+        <h3>Reducing state attenuates ectodomain shedding of GPVI while restoring adhesion capacities of stored platelets: evidence addressing the controversy around the effects of redox condition on thrombosis</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Solouki, Amin; Roudsari, Zahra Oushyani; Kargar, Faranak; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of Thrombosis and Thrombolysis · 2020 · Vol. 50 · No. 1 · pp. 123-134</p>
+      </article>
+      <article class="publication">
+        <h3>Down-regulation of platelet adhesion receptors is a controlling mechanism of thrombosis, while also affecting post-transfusion efficacy of stored platelets</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Mohtashami, Maryam; Ghasemzadeh, Mehran</p>
+        <p class="journal">Thrombosis journal · 2019 · Vol. 17 · No. 1 · pp. 20</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet spreading on fibrinogen matrix, a reliable and sensitive marker of platelet functional activity during storage: E. Hosseini et al.</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran; Azizvakili, Elaheh; Beshkar, Pezhman</p>
+        <p class="journal">Journal of thrombosis and thrombolysis · 2019 · Vol. 48 · No. 3 · pp. 430-438</p>
+      </article>
+      <article class="publication">
+        <h3>ROS scavenger, N‐acetyl‐l‐cysteine and NOX specific inhibitor, VAS2870 reduce platelets apoptosis while enhancing their viability during storage</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran; Atashibarg, Mahtab; Haghshenas, Masood</p>
+        <p class="journal">Transfusion · 2019 · Vol. 59 · No. 4 · pp. 1333-1343</p>
+      </article>
+      <article class="publication">
+        <h3>Induction of apoptosis in cancer cells of pre-B ALL patients after exposure to platelets, platelet-derived microparticles and soluble CD40 ligand</h3>
+        <p class="authors">Yaftian, Morteza; Yari, Fatemeh; Ghasemzadeh, Mehran; Azad, Vahid Fallah; Haghighi, Mansoureh</p>
+        <p class="journal">Cell Journal (Yakhteh) · 2018 · Vol. 20 · No. 1 · pp. 120</p>
+      </article>
+      <article class="publication">
+        <h3>Intraplatelet reactive oxygen species (ROS) correlate with the shedding of adhesive receptors, microvesiculation and platelet adhesion to collagen during storage: does endogenous ROS generation downregulate platelet adhesive function?</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat; Roudsari, Zahra Oushyani; Zadkhak, Parvin</p>
+        <p class="journal">Thrombosis Research · 2018 · Vol. 163 · pp. 153-161</p>
+      </article>
+      <article class="publication">
+        <h3>Reactive oxygen species generated by cd45-cells distinct from leukocyte population in platelet concentrates is correlated with the expression and release of platelet activation markers during storage</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat; Shahbaz Ghasabeh, Amin; Mousavi Hosseini, Kamran</p>
+        <p class="journal">Transfusion Medicine and Hemotherapy · 2018 · Vol. 45 · No. 1 · pp. 33-41</p>
+      </article>
+      <article class="publication">
+        <h3>Reverse correlations of collagen-dependent platelet aggregation and adhesion with GPVI shedding during storage</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Beshkar, Pezhman; Ghasemzadeh, Mehran</p>
+        <p class="journal">Journal of thrombosis and thrombolysis · 2018 · Vol. 46 · No. 4 · pp. 534-540</p>
+      </article>
+      <article class="publication">
+        <h3>Superior integrin activating capacity and higher adhesion to fibrinogen matrix in buffy coat-derived platelet concentrates (PCs) compared to PRP-PCs</h3>
+        <p class="authors">Beshkar, Pezhman; Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran</p>
+        <p class="journal">Transfusion and Apheresis Science · 2018 · Vol. 57 · No. 1 · pp. 76-81</p>
+      </article>
+      <article class="publication">
+        <h3>GPVI modulation during platelet activation and storage: its expression levels and ectodomain shedding compared to markers of platelet storage lesion</h3>
+        <p class="authors">Hosseini, Ehteramolsadat; Ghasemzadeh, Mehran; Nassaji, Fatemeh; Jamaat, Zeynab Pirmohammad</p>
+        <p class="journal">Platelets · 2017 · Vol. 28 · No. 5 · pp. 498-508</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet granule release is associated with reactive oxygen species generation during platelet storage: a direct link between platelet pro-inflammatory and oxidation states</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Thrombosis Research · 2017 · Vol. 156 · pp. 101-104</p>
+      </article>
+      <article class="publication">
+        <h3>Intravascular leukocyte migration through platelet thrombi: directing leukocytes to sites of vascular injury</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Thrombosis and haemostasis · 2015 · Vol. 113 · No. 6 · pp. 1224-1235</p>
+      </article>
+      <article class="publication">
+        <h3>Thrombin-dependent intravascular leukocyte trafficking regulated by fibrin and the platelet receptors GPIb and PAR4</h3>
+        <p class="authors">Kaplan, Zane S; Zarpellon, Alessandro; Alwis, Imala; Yuan, Yuping; McFadyen, James; Ghasemzadeh, Mehran; Schoenwaelder, Simone M; Ruggeri, Zaverio M; Jackson, Shaun P</p>
+        <p class="journal">Nature communications · 2015 · Vol. 6 · No. 1 · pp. 7835</p>
+      </article>
+      <article class="publication">
+        <h3>Modulation of hyperthermia-induced platelet aggregation inhibition in the presence of urea</h3>
+        <p class="authors">Aliasgharzadeh, Akbar; Gharehbaghian, Ahmad; Taherian, Ali Akbar; Ghasemzadeh, Mehran; Salimian, Morteza</p>
+        <p class="journal">International Journal of Hyperthermia · 2013 · Vol. 29 · No. 3 · pp. 256-258</p>
+      </article>
+      <article class="publication">
+        <h3>Platelet-leukocyte crosstalk: Linking proinflammatory responses to procoagulant state</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Hosseini, Ehteramolsadat</p>
+        <p class="journal">Thrombosis research · 2013 · Vol. 131 · No. 3 · pp. 191-197</p>
+      </article>
+      <article class="publication">
+        <h3>The CXCR1/2 ligand NAP-2 promotes directed intravascular leukocyte migration through platelet thrombi</h3>
+        <p class="authors">Ghasemzadeh, Mehran; Kaplan, Zane S; Alwis, Imala; Schoenwaelder, Simone M; Ashworth, Katrina J; Westein, Erik; Hosseini, Ehteramolsadat; Salem, Hatem H; Slattery, Robyn; McColl, Shaun R</p>
+        <p class="journal">Blood, The Journal of the American Society of Hematology · 2013 · Vol. 121 · No. 22 · pp. 4555-4566</p>
+      </article>
+      <article class="publication">
+        <h3>Different stages of platelet adhesion to the site of vascular injury</h3>
+        <p class="authors">Hosseini, E; Ghasemzadeh, M</p>
+        <p class="journal">Iranian Journal of Blood and Cancer · 2012 · Vol. 4 · No. 3 · pp. 133-142</p>
+      </article>
+      <article class="publication">
+        <h3>Investigation of signaling cross-talk between platelets and neutrophils</h3>
+        <p class="authors">Ghasemzadeh, Mehran</p>
+        <p class="journal">2009</p>
+      </article>
+    </div>
+    <p class="note" id="noPublicationResults" hidden>No matching publications found.</p>
   </section>
 
   <section id="profiles">
     <h2>Academic Profiles</h2>
-
-    <p>
-      Access to academic profiles and research publications:
-    </p>
-
+    <p>Access the academic profile and publication record:</p>
     <div class="profile-links">
-      <!-- Add verified profile links here -->
-
-      <a href="#profiles">Google Scholar</a>
-      <a href="#profiles">ORCID</a>
-      <a href="#profiles">ResearchGate</a>
-      <a href="#profiles">LinkedIn</a>
+      <a class="primary-profile"
+         href="https://scholar.google.com/citations?user=h27ng2UAAAAJ&hl=en"
+         target="_blank" rel="noopener noreferrer">Google Scholar</a>
     </div>
-
-    <p class="note">
-      Official profile links will be added after verification.
-    </p>
   </section>
 
   <section id="contact">
@@ -463,6 +774,30 @@
 <footer>
   © 2026 Professor Mehran Ghasemzadeh. All rights reserved.
 </footer>
+
+
+<script>
+  (function () {
+    const searchInput = document.getElementById('publicationSearch');
+    const publications = Array.from(document.querySelectorAll('#all-publications .publication'));
+    const noResults = document.getElementById('noPublicationResults');
+
+    if (!searchInput) return;
+
+    searchInput.addEventListener('input', function () {
+      const query = this.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      publications.forEach(function (item) {
+        const matches = item.textContent.toLowerCase().includes(query);
+        item.hidden = !matches;
+        if (matches) visibleCount += 1;
+      });
+
+      noResults.hidden = visibleCount !== 0;
+    });
+  })();
+</script>
 
 </body>
 </html>
