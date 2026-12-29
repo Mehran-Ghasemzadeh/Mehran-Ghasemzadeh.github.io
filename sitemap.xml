@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mehran-ghasemzadeh.github.io/</loc>
-    <image:image>
-      <image:loc>https://mehran-ghasemzadeh.github.io/portrait.jpg</image:loc>
-      <image:title>Official Portrait of Professor Mehran Ghasemzadeh</image:title>
-      <image:caption>Professor Mehran Ghasemzadeh, platelet biology and thrombosis researcher</image:caption>
-    </image:image>
   </url>
-
 </urlset>
